@@ -2,7 +2,7 @@ module github.com/gkwa/nearstand
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/dustin/go-humanize v1.1.0
